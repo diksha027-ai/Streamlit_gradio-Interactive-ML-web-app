@@ -14,7 +14,7 @@ This is an educational example, not advice or a reliable prediction about any in
 
 ## Run locally
 
-Use Python **3.14.6** (the version used to train the included model), then run:
+Use Python **3.13.18** (the version used to train the included model), then run:
 
 ```bash
 pip install -r requirements.txt
@@ -45,3 +45,4 @@ The training script downloads the seaborn Titanic dataset when it runs.
 **Live app:** <ADD LINK AFTER DEPLOYING>
 
 **Screenshot:** `screenshots/prediction.png`
+
